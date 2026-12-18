@@ -67,3 +67,18 @@ uv run jupyter notebook notebook_name.ipynb
 
 
 The command will automatically open a Jupyter interface in your default web browser. From there, you can navigate through the project files, open `.ipynb` notebooks and run the analyses or train the models.
+
+## Acknowledgments
+
+This project builds on the code of the [regor-unimore/MARSIS](https://github.com/regor-unimore/MARSIS) repository (MIT License, Copyright 2026, Manuel Iori), which accompanies the study by Ferrari et al. (2025) on the prediction of MARSIS radio signal quality with explainable AI techniques. The data employed in this work come from the MARSIS radar on board the ESA Mars Express mission.
+
+Starting from the original code, this project introduces the following modifications and additions:
+
+- **PyTorch port:** translation of the original TensorFlow/Keras training pipeline into PyTorch, with a verification that the two implementations yield substantially the same performance.
+- **Inclusion of the $F_{10.7}$ index:** integration of the 10.7 cm solar radio flux as an input feature and comparison of the model performance with and without it, including an evaluation of the impact of the batch size.
+- **Exploratory data analysis:** analysis of the target distribution, of the autocorrelation of the $F_{10.7}$ index, and of the Spearman correlations among the features.
+- **Extended SHAP analysis:** fold-level (macro) and sample-level (micro) analyses focused on the role of the $F_{10.7}$ index, including dependence and waterfall plots.
+- **Explainable Boosting Machines:** training of EBMs with InterpretML as an interpretable-by-design comparison with the neural network.
+- **Forecasting of the $F_{10.7}$ index:** experiments with a one-month lagged dataset, a linear regression baseline, and walk-forward LSTM models, together with a cascaded evaluation in which the LSTM forecasts replace the real values as input to the MLP.
+
+This work was developed as a project for the Explainable Artificial Intelligence course at the University of Florence.
