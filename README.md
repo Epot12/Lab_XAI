@@ -6,6 +6,7 @@ To this end, the radar emits electromagnetic waves that are reflected by the Mar
 
 ## Repository Structure
 - **Lab_XAI_REPORT.pdf:** project report.
+- **ENG_Lab_XAI.pdf:** English version of the project report.
 - **Lab_XAI_pytorch:** the folder contains the main script (which includes the MLP experiments), flux_pred_main.ipynb (solar flux index prediction), and ebms_main.ipynb (experiments with Explainable Boosting Machines, or EBMs), along with their corresponding utility modules.
 - **Lab_XAI_tensorflow:** contains the original TensorFlow/Keras code, intended to be run in Google Colab.
 
