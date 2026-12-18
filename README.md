@@ -1,6 +1,6 @@
 # Explainable Artificial Intelligence (XAI) Project Work
 
-This project focuses on the application of Explainable Artificial Intelligence (XAI) techniques in the field of space observation. Specifically, the observations considered in this project are acquired by the MARSIS radar onboard the European Space Agency’s (ESA) Mars Express spacecraft, a mission dedicated to the exploration and analysis of Mars, with the aim of identifying conditions that may be suitable for human life, such as the presence of water.
+This project focuses on the application of Explainable Artificial Intelligence (XAI) techniques in the field of space observation. Specifically, the observations considered in this project are acquired by the MARSIS radar on board the European Space Agency’s (ESA) Mars Express spacecraft, a mission dedicated to the exploration and analysis of Mars, with the aim of identifying conditions that may be suitable for human life, such as the presence of water.
 
 To this end, the radar emits electromagnetic waves that are reflected by the Martian surface. By analyzing these reflected signals, it is possible to gain insights into the composition of the planet’s surface and subsurface.
 
