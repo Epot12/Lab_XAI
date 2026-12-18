@@ -80,5 +80,3 @@ Starting from the original code, this project introduces the following modificat
 - **Extended SHAP analysis:** fold-level (macro) and sample-level (micro) analyses focused on the role of the $F_{10.7}$ index, including dependence and waterfall plots.
 - **Explainable Boosting Machines:** training of EBMs with InterpretML as an interpretable-by-design comparison with the neural network.
 - **Forecasting of the $F_{10.7}$ index:** experiments with a one-month lagged dataset, a linear regression baseline, and LSTM models, together with a cascaded evaluation in which the LSTM forecasts replace the real values as input to the MLP.
-
-This work was developed as a project for the Explainable Artificial Intelligence course at the University of Florence.
