@@ -70,7 +70,7 @@ The command will automatically open a Jupyter interface in your default web brow
 
 ## Acknowledgments
 
-This project builds on the code of the [regor-unimore/MARSIS](https://github.com/regor-unimore/MARSIS) repository (MIT License, Copyright 2026, Manuel Iori), which accompanies the study by Ferrari et al. (2025) on the prediction of MARSIS radio signal quality with explainable AI techniques. The data employed in this work come from the MARSIS radar on board the ESA Mars Express mission.
+This project builds on the code of the [regor-unimore/MARSIS](https://github.com/regor-unimore/MARSIS) repository (MIT License, Copyright 2026, Manuel Iori). The data employed in this work come from the MARSIS radar on board the ESA Mars Express mission.
 
 Starting from the original code, this project introduces the following modifications and additions:
 
